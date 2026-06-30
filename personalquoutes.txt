@@ -1,9 +1,4 @@
 Strength through struggle - Michael Choi
 
-<<<<<<< HEAD
-I like blue - Jay Patel
-=======
-I like blue - Jay Patel
+I like green - Jay Patel
 
-I like red - John Pascal
->>>>>>> personal_quoutes
